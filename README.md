@@ -16,15 +16,3 @@ By processing simultaneous EEG and fNIRS recordings from a clinical cohort of 9 
 **1. Install Dependencies:**
 ```bash
 pip install mne mne-nirs openneuro-py numpy scipy pandas matplotlib seaborn
-**2. Download the Dataset: Use the openneuro-py CLI tool to download the required dataset into the project directory:**
-
-```bash
-
-
-openneuro-py download --dataset ds004541 --target-dir ./ds004541
-**3. Run the Analysis: Execute the analysis script to process all 9 patients and generate the final cohort plot:**
-
-```bash
-
-
-python OFT_empirical_validation.py
